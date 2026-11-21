@@ -1,0 +1,242 @@
+/* ==========================================================================
+   ABOUT PAGE SPECIFIC STYLES
+   ========================================================================== */
+
+/* --- Page Header (Hero) --- */
+.about-hero {
+    background-color: var(--blush-light, #FDF1F1);
+    padding: 10rem 1rem 6rem;
+    margin-top: -80px; /* Pulls it up behind the transparent navbar */
+}
+
+.about-intro-text {
+    font-family: var(--font-sans, 'Inter', sans-serif);
+    color: var(--dusty-rose, #D99A9F);
+    font-size: 0.85rem;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 0.15em;
+    margin-bottom: 1rem;
+}
+
+.about-main-title {
+    font-family: var(--font-serif, 'Cormorant Garamond', serif);
+    color: var(--chocolate, #3B211E);
+    font-size: clamp(2.2rem, 5vw, 4rem);
+    font-weight: 700;
+    line-height: 1.2;
+}
+
+.highlight-pink {
+    color: var(--dusty-rose, #D99A9F);
+    font-style: italic;
+}
+
+/* --- Alternating Sections --- */
+.about-section {
+    position: relative;
+}
+
+.about-section-title {
+    font-family: var(--font-serif, 'Cormorant Garamond', serif);
+    color: var(--chocolate, #3B211E);
+    font-size: clamp(1.8rem, 3vw, 2.5rem);
+    font-weight: 600;
+    margin-bottom: 1.2rem;
+}
+
+.about-text {
+    font-family: var(--font-sans, 'Inter', sans-serif);
+    color: var(--text-soft, #5A4A47);
+    font-size: 1rem;
+    line-height: 1.8;
+    margin-bottom: 1.2rem; /* Gives space between paragraphs */
+}
+
+/* --- Image Wrappers (Prevents stretching) --- */
+.about-img-wrapper {
+    width: 100%;
+    max-height: 600px; /* Prevents the image from getting too tall */
+    border-radius: 16px;
+    overflow: hidden; /* Keeps the rounded corners clean */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: var(--blush-light, #FDF1F1); /* Fallback color */
+}
+
+.about-img-wrapper img {
+    width: 100%;
+    height: 100%;
+    max-height: 600px;
+    object-fit: cover; /* Crops it neatly instead of stretching */
+    border-radius: 16px;
+}
+
+/* --- Mission & Values Cards --- */
+.value-card {
+    background-color: var(--white, #FFFFFF);
+    border-radius: 16px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.04);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    border: 1px solid rgba(232, 216, 200, 0.5);
+}
+
+.value-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.08);
+    border-color: var(--blush, #F4C9CC);
+}
+
+.value-icon {
+    font-size: 2.5rem;
+    display: inline-block;
+    background-color: var(--blush-light, #FDF1F1);
+    width: 70px;
+    height: 70px;
+    line-height: 70px;
+    border-radius: 50%;
+    margin: 0 auto;
+}
+
+.value-card h4 {
+    font-family: var(--font-serif, 'Cormorant Garamond', serif);
+    color: var(--chocolate, #3B211E);
+    font-weight: 700;
+    font-size: 1.4rem;
+    margin-bottom: 1rem;
+}
+
+.value-card .about-text {
+    font-size: 0.95rem;
+    line-height: 1.6;
+    margin-bottom: 0;
+}
+
+/* --- Founder Quote Styling --- */
+.founder-quote {
+    border-left: 3px solid var(--dusty-rose, #D99A9F);
+    background-color: var(--blush-light, #FDF1F1);
+    padding: 1rem 1.2rem;
+    border-radius: 0 8px 8px 0;
+}
+
+/* ==========================================================================
+   FOUNDER STATS SECTION
+   ========================================================================== */
+.founder-stats {
+    display: flex;
+    flex-direction: column;
+    gap: 2.5rem;
+    padding-left: 2rem;
+    border-left: 1px solid var(--champagne, #E8D8C8); /* The vertical divider line */
+    margin-top: 1rem;
+}
+
+.stat-item {
+    display: flex;
+    flex-direction: column;
+}
+
+.stat-number {
+    font-family: var(--font-serif, 'Cormorant Garamond', serif);
+    font-size: clamp(2.5rem, 4vw, 3.5rem);
+    font-weight: 400;
+    color: var(--chocolate, #3B211E);
+    line-height: 1;
+    margin-bottom: 0.3rem;
+}
+
+.stat-label {
+    font-family: var(--font-sans, 'Inter', sans-serif);
+    font-size: 0.75rem;
+    font-weight: 500;
+    text-transform: uppercase;
+    letter-spacing: 0.15em;
+    color: var(--text-soft, #5A4A47);
+}
+
+/* --- Closing CTA Section --- */
+.about-closing-cta {
+    background-color: var(--blush-light, #FDF1F1);
+    padding: 4rem 1rem;
+    border-top: 1px solid var(--champagne, #E8D8C8);
+}
+
+.closing-statement {
+    font-family: var(--font-serif, 'Cormorant Garamond', serif);
+    color: var(--chocolate, #3B211E);
+    font-size: clamp(1.5rem, 3vw, 2.2rem);
+    font-weight: 600;
+    line-height: 1.4;
+    max-width: 700px;
+    margin: 0 auto;
+}
+
+.about-closing-cta .btn-chocolate-solid {
+    background-color: var(--chocolate, #3B211E);
+    color: var(--cream, #FFF8F2);
+    border: 1.5px solid var(--chocolate, #3B211E);
+    font-weight: 500;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    border-radius: 50px;
+    transition: all 0.3s ease;
+}
+
+.about-closing-cta .btn-chocolate-solid:hover {
+    background-color: transparent;
+    color: var(--chocolate, #3B211E);
+    transform: translateY(-2px);
+}
+
+/* --- Footer (Matching Gallery Page) --- */
+.gallery-footer {
+    background-color: var(--chocolate, #3B211E);
+    color: var(--cream, #FFF8F2);
+    padding: 2.5rem 1rem;
+    font-family: var(--font-sans, 'Inter', sans-serif);
+    font-size: 0.9rem;
+}
+
+.footer-social-link {
+    color: var(--blush, #F4C9CC);
+    text-decoration: none;
+    font-weight: 500;
+    transition: color 0.3s ease;
+}
+
+.footer-social-link:hover {
+    color: var(--white, #FFFFFF);
+}
+
+/* ==========================================================================
+   RESPONSIVENESS
+   ========================================================================== */
+@media (max-width: 991.98px) {
+    .about-hero {
+        padding: 8rem 1rem 4rem;
+        margin-top: 0;
+    }
+    
+    .about-section {
+        padding-top: 3rem;
+        padding-bottom: 3rem;
+    }
+
+    /* Makes the stats sit in a row on mobile instead of a column */
+    .founder-stats {
+        padding-left: 0;
+        border-left: none;
+        flex-direction: row;
+        justify-content: space-between;
+        border-top: 1px solid var(--champagne, #E8D8C8);
+        padding-top: 2rem;
+        margin-top: 1rem;
+        text-align: center;
+    }
+    
+    .stat-item {
+        align-items: center;
+    }
+}
