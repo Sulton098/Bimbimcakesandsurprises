@@ -550,6 +550,57 @@
             });
         });
     }
+        // Trigger Cursive Animation on Scroll
+    const titleWrapper = document.querySelector('.christmas-title-wrapper');
+    if (titleWrapper) {
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('animate');
+                    observer.unobserve(entry.target);
+                }
+            });
+        }, { threshold: 0.5 });
+        
+        observer.observe(titleWrapper);
+    }
+        /* ----------------------------------------------------------------------
+       13. CHRISTMAS SNOW GENERATOR
+    ---------------------------------------------------------------------- */
+    function initSnow() {
+        const snowContainer = document.getElementById('snowContainer');
+        if (!snowContainer) return;
+
+        // Respect user preferences for reduced motion
+        if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+
+        const snowflakeCount = 40; // Number of snowflakes on screen
+
+        for (let i = 0; i < snowflakeCount; i++) {
+            const snowflake = document.createElement('div');
+            snowflake.classList.add('snowflake');
+            
+            // Random size between 2px and 6px
+            const size = Math.random() * 4 + 2;
+            snowflake.style.width = `${size}px`;
+            snowflake.style.height = `${size}px`;
+            
+            // Random horizontal position
+            snowflake.style.left = `${Math.random() * 100}%`;
+            
+            // Random animation duration between 5s and 15s
+            const duration = Math.random() * 10 + 5;
+            snowflake.style.animationDuration = `${duration}s`;
+            
+            // Random delay so they don't all fall at once
+            snowflake.style.animationDelay = `${Math.random() * 5}s`;
+            
+            // Random opacity
+            snowflake.style.opacity = Math.random() * 0.6 + 0.3;
+
+            snowContainer.appendChild(snowflake);
+        }
+    }
 
     /* ----------------------------------------------------------------------
        12. INITIALIZE EVERYTHING
@@ -568,5 +619,20 @@
         initContactForm();
         initVipForm();
         initSmoothAnchors();
+        initSnow(); 
     });
 })();
+    // Trigger Cursive Animation on Scroll
+    const titleWrapper = document.querySelector('.christmas-title-wrapper');
+    if (titleWrapper) {
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('animate');
+                    observer.unobserve(entry.target);
+                }
+            });
+        }, { threshold: 0.5 });
+        
+        observer.observe(titleWrapper);
+    }

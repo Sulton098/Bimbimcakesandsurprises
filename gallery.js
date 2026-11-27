@@ -2,7 +2,7 @@ document.addEventListener('DOMContentLoaded', () => {
     
     // 1. TYPEWRITER EFFECT
     const textElement = document.getElementById('typewriter-text');
-    const text = "You're Welcome to The Gallery of Bimbimcakes & Surprises.";
+    const text = "You're Welcome to The Gallery of Bimbimcakes,surprise&Events.";
     let i = 0;
 
     if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) {

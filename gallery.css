@@ -275,3 +275,39 @@ img {
     .intro-title::after { animation: none; content: ''; }
     .portfolio-subtitle { animation: none; opacity: 1; }
 }
+/* ==========================================================================
+   ULTIMATE FIX: PREVENT HORIZONTAL SCROLLING SITE-WIDE
+   ========================================================================== */
+
+/* 1. Lock the body to the screen width */
+html, body {
+    width: 100%;
+    max-width: 100vw;
+    overflow-x: hidden !important;
+    margin: 0;
+    padding: 0;
+}
+
+/* 2. Ensure all containers and rows wrap correctly and hide scrollbars */
+.container, .container-fluid, .row, section {
+    max-width: 100vw;
+    flex-wrap: wrap !important;
+    -ms-overflow-style: none !important;  /* IE and Edge */
+    scrollbar-width: none !important;  /* Firefox */
+}
+
+/* 3. Hide the visual scrollbar on Chrome/Safari */
+.container::-webkit-scrollbar, 
+.container-fluid::-webkit-scrollbar, 
+.row::-webkit-scrollbar, 
+section::-webkit-scrollbar {
+    display: none !important;
+    width: 0 !important;
+    height: 0 !important;
+}
+
+/* 4. Ensure images never stretch the grid */
+img {
+    max-width: 100%;
+    height: auto;
+}
