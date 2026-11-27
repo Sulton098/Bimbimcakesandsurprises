@@ -704,23 +704,55 @@ h1, h2, h3, h4, h5, .section-title {
 }
 
 
-
-@keyframes giftGlow {
-    0% { filter: drop-shadow(0 0 5px rgba(248, 181, 0, 0.4)); }
-    100% { filter: drop-shadow(0 0 20px rgba(248, 181, 0, 0.9)); }
+/* ==========================================================================
+   CHRISTMAS CURSIVE TEXT (Safari & iOS Compatible)
+   ========================================================================== */
+.christmas-title-wrapper {
+    width: 100%;
+    margin: 1.5rem auto 1rem;
+    display: flex;
+    justify-content: center;
 }
-.cursive-title-svg { width: 100%; height: auto; overflow: visible; }
-.cursive-text {
-    font-family: 'Great Vibes', cursive; font-size: 55px;
-    fill: transparent; stroke: var(--champagne, #E8D8C8); stroke-width: 0.8px;
-    stroke-dasharray: 1000; stroke-dashoffset: 1000;
+
+.cursive-text-safari {
+    font-family: 'Great Vibes', cursive;
+    font-size: clamp(2.5rem, 6vw, 4.5rem); /* Responsive font size */
+    color: transparent;
+    margin: 0;
+    padding: 0;
+    line-height: 1.2;
+    
+    /* This creates the gold foil texture */
+    background: linear-gradient(
+        to right, 
+        #FCEABB 20%, 
+        #FFFFFF 40%, 
+        #FFFFFF 60%, 
+        #B8860B 80%
+    );
+    background-size: 200% auto;
+    -webkit-background-clip: text;
+    background-clip: text;
+    
+    /* This makes the gradient slide across the text */
+    animation: shimmerGold 4s linear infinite;
+    
+    /* A subtle glow around the text */
     filter: drop-shadow(0px 0px 10px rgba(248, 181, 0, 0.3));
 }
-.christmas-title-wrapper.animate .cursive-text {
-    animation: drawCursive 4s ease-in-out forwards, fillGold 2s ease-in-out 3s forwards;
+
+@keyframes shimmerGold {
+    to {
+        background-position: 200% center;
+    }
 }
-@keyframes drawCursive { to { stroke-dashoffset: 0; } }
-@keyframes fillGold { to { fill: url(#textGoldGradient); stroke: transparent; } }
+
+/* Mobile Adjustments */
+@media (max-width: 767.98px) {
+    .cursive-text-safari {
+        font-size: clamp(2rem, 8vw, 3rem);
+    }
+}
 .festive-divider { display: flex; align-items: center; justify-content: center; gap: 1rem; margin: 1.5rem auto; max-width: 300px; }
 .festive-divider .line { height: 1px; flex-grow: 1; background: linear-gradient(to right, transparent, var(--champagne, #E8D8C8), transparent); opacity: 0.5; }
 .festive-divider .icon { color: var(--champagne, #E8D8C8); font-size: 1.2rem; animation: pulseGlow 2s infinite alternate; }

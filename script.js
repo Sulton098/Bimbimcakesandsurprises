@@ -622,17 +622,4 @@
         initSnow(); 
     });
 })();
-    // Trigger Cursive Animation on Scroll
-    const titleWrapper = document.querySelector('.christmas-title-wrapper');
-    if (titleWrapper) {
-        const observer = new IntersectionObserver((entries) => {
-            entries.forEach(entry => {
-                if (entry.isIntersecting) {
-                    entry.target.classList.add('animate');
-                    observer.unobserve(entry.target);
-                }
-            });
-        }, { threshold: 0.5 });
-        
-        observer.observe(titleWrapper);
-    }
+    
