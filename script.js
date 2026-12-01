@@ -366,7 +366,6 @@
             const formData = {
                 name: (document.getElementById('fullName') || {}).value || '',
                 phone: (document.getElementById('phone') || {}).value || '',
-                email: (document.getElementById('email') || {}).value || '',
                 occasion: (document.getElementById('occasionType') || {}).value || '',
                 pkg: (document.getElementById('packageSelect') || {}).value || '',
                 budget: (document.getElementById('budget') || {}).value || '',
@@ -380,7 +379,6 @@
             let message = `*✨ NEW SURPRISE REQUEST ✨*\n\n`;
             message += `*Name:* ${formData.name}\n`;
             message += `*Phone:* ${formData.phone}\n`;
-            message += `*Email:* ${formData.email}\n\n`;
             if (formData.occasion) message += `*Occasion:* ${formData.occasion}\n`;
             if (formData.pkg) message += `*Package:* ${formData.pkg}\n`;
             if (formData.budget) message += `*Budget:* ${formData.budget}\n`;
